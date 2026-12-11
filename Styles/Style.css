@@ -12,23 +12,77 @@ body {
     color: #303030;
 }
 
-
+/* ========== HEADER / BARRA DE NAVEGACIÓN ========== */
 header {
     background-color: #303030;
     padding: 15px 40px;
     display: flex;
-    justify-content: space-between; 
-    align-items: center;            
+    justify-content: space-between;
+    align-items: center;
 }
 
 header .logo {
-    height: 40px;   
+    height: 40px;
     width: auto;
     display: block;
 }
 
 header .lupa {
-    height: 28px;   
+    height: 28px;
     width: auto;
     cursor: pointer;
+}
+
+
+.hero {
+    height: 600px;
+    background-image: url('../assets/images/bailarines.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;         
+    justify-content: flex-end;       
+    align-items: flex-start;         
+
+    padding: 0 40px 60px;
+}
+
+.hero-content {
+    max-width: 500px;                
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn-register {
+    display: inline-block;          
+    font-family: 'Oswald', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #ff6309;
+    padding: 14px 32px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-register:hover {
+    background-color: #e8631c;
 }

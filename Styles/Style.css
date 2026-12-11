@@ -33,7 +33,7 @@ header .lupa {
     cursor: pointer;
 }
 
-/* ========== HERO ========== */
+
 .hero {
     height: 600px;
     background-image: url('../assets/images/background.png');
@@ -87,7 +87,7 @@ header .lupa {
     background-color: #e8631c;
 }
 
-/* ========== DANCE TOUR ========== */
+
 .dance-tour {
     background-color: #ff6309;
     color: #ffffff;
@@ -148,4 +148,87 @@ header .lupa {
     font-size: 0.95rem;
     line-height: 1.5;
     color: #e0e0e0;
+}
+
+
+.pricing {
+    background-color: #303030;
+    color: #ffffff;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.pricing h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.pricing-description {
+    max-width: 600px;
+    margin: 0 auto 50px;
+    text-align: center;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    width: 280px;
+    background-color: #ff6309;
+    padding: 35px 25px;
+    border-radius: 6px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.pricing-card .badge {
+    width: 55px;
+    height: auto;
+}
+
+.pricing-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.pricing-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+.price-btn {
+    display: block;
+    width: 100%;
+    background-color: #303030;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 14px 0;
+    border-radius: 4px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.price-btn:hover {
+    background-color: #1a1a1a;
 }

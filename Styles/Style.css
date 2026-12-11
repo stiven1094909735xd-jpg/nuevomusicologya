@@ -11,3 +11,24 @@ body {
     background-color: #ffffff;
     color: #303030;
 }
+
+
+header {
+    background-color: #303030;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+}
+
+header .logo {
+    height: 40px;   
+    width: auto;
+    display: block;
+}
+
+header .lupa {
+    height: 28px;   
+    width: auto;
+    cursor: pointer;
+}

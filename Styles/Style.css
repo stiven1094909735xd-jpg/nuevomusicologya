@@ -12,7 +12,6 @@ body {
     color: #303030;
 }
 
-
 header {
     background-color: #303030;
     padding: 15px 40px;
@@ -33,20 +32,17 @@ header .lupa {
     cursor: pointer;
 }
 
-
 .hero {
     height: 600px;
     background-image: url('../assets/images/background.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     align-items: flex-start;
-
-    padding: 0 40px 60px;
+    padding: 0 40px 70px 150px;
 }
 
 .hero-content {
@@ -56,15 +52,16 @@ header .lupa {
 
 .hero-content h1 {
     font-family: 'Oswald', sans-serif;
-    font-size: 4rem;
+    font-size: 4.2rem;
     font-weight: 700;
+    letter-spacing: 3px;
     margin-bottom: 15px;
     text-transform: uppercase;
 }
 
 .hero-content p {
     font-size: 1rem;
-    line-height: 1.6;
+    line-height: 1.5;
     margin-bottom: 25px;
 }
 
@@ -80,13 +77,13 @@ header .lupa {
     padding: 14px 32px;
     border: none;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 
 .btn-register:hover {
     background-color: #e8631c;
+    opacity: 0.85;
 }
-
 
 .dance-tour {
     background-color: #ff6309;
@@ -108,7 +105,7 @@ header .lupa {
     max-width: 600px;
     margin: 0 auto 40px;
     text-align: center;
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
 .cards-container {
@@ -150,7 +147,6 @@ header .lupa {
     color: #e0e0e0;
 }
 
-
 .pricing {
     background-color: #303030;
     color: #ffffff;
@@ -171,7 +167,7 @@ header .lupa {
     max-width: 600px;
     margin: 0 auto 50px;
     text-align: center;
-    line-height: 1.6;
+    line-height: 1.5;
     color: #e0e0e0;
 }
 
@@ -187,7 +183,6 @@ header .lupa {
     background-color: #ff6309;
     padding: 35px 25px;
     border-radius: 6px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -226,9 +221,23 @@ header .lupa {
     padding: 14px 0;
     border-radius: 4px;
     margin-top: 10px;
-    transition: background-color 0.3s ease;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 
 .price-btn:hover {
     background-color: #1a1a1a;
+    opacity: 0.85;
+}
+
+footer {
+    background-color: #ff6309;
+    color: #ffffff;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 0.95rem;
+    line-height: 1.5;
 }
